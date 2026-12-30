@@ -1,0 +1,14 @@
+# Rapports générés
+*.pdf
+*.docx
+*.doc
+Rendu/
+
+# Classeurs Excel
+*.xlsx
+*.xls
+*.xlsm
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,25 @@
+Peux tu me faire un script python que je peux lancer  qui : 
+- scannera le fichier excel dans ce dossier
+- aura pour rendu un prototype du style de l'image dans le dossier ?
+
+Le rendu final doit se faire en fichier pdf.
+
+Les onglets du fichiers excel à lire sont ( FINANCE GROUPE TOUT, ARGENT_GARDE_CHEZ_MOI).
+
+Ceci doit rester une des fonctionnalités sachant qu'on peux faire évoluer le tout plus tard.
+
+
+Dans l'onglet "FINANCES GROUPE TOUT" nous avons plusieurs tableaux : 
+- le tableau avec entête "SUIVI DU VERSEMENT DES GROUPES DANS LA SOUS ZONE (Centres de retraite)"
+donnera le montant pour centre de retraite. la somme finale pour chaque tableau dans cet onglet se trouve tout en bas du tableau correspondant en colonne O.
+Par exemple, pour le centre de retraite c'est O120 (et il faudra le mettre en positif dans le resultat final).
+
+- Pour les contributions mensuelles, il faudra se basser sur le tableau avec entpete "SUIVI DU VERSEMENT DES GROUPES DANS LA SOUS ZONE (70% des Contributions mensuelles des groupes du Pays)"
+Total en O145.
+
+- Récupéré tous les chants "...reliquat..." depuis l'onglet "aregent_garde_chez_moi" et les sommes pour chaque reliquat se trouve en colonne O également.
+
+
+
+thierry.tagne@intervenants.efrei.net
+TTk@rol_&&94

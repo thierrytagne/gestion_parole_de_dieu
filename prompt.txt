@@ -1,0 +1,70 @@
+J'ai besoin à base de ces fichiers générer un rapport annuel des évènements en France.
+Le rapport sera sous cette forme : 
+
+[titre du document]
+
+evenement 1 : .......
+Date : ........
+Entrées : xxxx euros
+Sorties : xxxx euros
+  - Détail des sorties : 
+     -- action 1 : montant euros
+	 -- action n : montant euros
+
+evenment n : etc...
+
+les fichiers en prendre en compte sont pour ce cas les fichiers du dossier 2026 (exclure le fichier FINANCE GROUPE PAROLE DE DIEU_GROUPE_FRANCE_2026.xlsx dan sles travaux pour le moment).
+chaque nom de fichier commence par la date d l'évènement, les mettre donc dans le rapport par ordre chronologique.
+
+Dit moi par fichier si tu as besoin de complements mais en general pour chacun de ces fichiers tu as deux onglets : 
+- "Suivi des inscriptions" (ou tu verras le montant global des entrées)
+- "Suivi du budget de la journée" (où tu auras le détail des sorties et le total des sorties. Il y aura aussi des quêtes ( demande de messe) et des ventes qu'il faudra ignorer dans cet onglet. par contre tout cequi est centre de retraite dans cet onglet il faudra sommer (expèces et carte bleu) et mettre le montant global dans le rapport.)
+
+Fait le script en python, et lorsqu'on exéute, préciser l'année pour qu'on puisse prendre un dossier en compte au fur et à mesure.
+l'année 2026, pour le moment et plus tard 2027 etc...
+
+Pour les couleurs du rapport final, il faudra qu'il soit jolie en terme de style et en pdf.
+
+SI tu as des questions tu pourras me les poser.
+
+
+Pour la V2, nous allons adapter notre script python et lorsque nous voyons "dans un sous onglet" quete messe, on l'ajoute dans les entrées.
+ceci est present juste dans l'evenement retraite de noel paris.
+Pour le style il peut être plus jolie, mettre les blocs dans des bandeaux avec des couleurs ajustées, bleu et or par exemple ou d'autre agencement jolie comme celui là.
+
+S'il ya pas de centre de retraite, ne pas mettre non renseigné. 
+Et pour chaque bloc, il faut ajouter le solde aussi (entrées - sorties)
+
+
+Pour la V3, comme sortie final, faire que la sortie soit dans un dossier "Rendu". 
+Et permettre aussi qu'en paramètre d'exécution du script en plus de l'année (pour le dossier), 
+ajouter la possibilité de mettre en sortie un pdf ou un word.
+
+Peux tu modifier le style et partir sur un du type de cette pièce jointe ? 
+ AUssi dans l fichier finance groupe..... on va mettre le solde global en caisse. Dans ce fichier, on a une feuille "finance paroisse", on a les contributions mensuelles sous zone (case P16 ), ce montant est 70% du montant global qu'il faudra calculer et préciser un truc du type (contrib ensuelles : xxx€ dont xxx€ dans la v=caisse de la souzone EAA). Dans cette même feuille total des entrées en france comprenant (contrib ensuelles, cntre de retraite, et reliquat des retraites nationnales) : colonne P30; total des sorties France colonne : P60; et le solde general France P62
+ 
+ Peux tu me faire un script python que je peux lancer  qui : 
+- scannera le fichier excel dans ce dossier
+- aura pour rendu un prototype du style de l'image dans le dossier ?
+
+Le rendu final doit se faire en fichier pdf.
+
+Les onglets du fichiers excel à lire sont ( FINANCE GROUPE TOUT, ARGENT_GARDE_CHEZ_MOI).
+
+Ceci doit rester une des fonctionnalités sachant qu'on peux faire évoluer le tout plus tard.
+
+
+Dans l'onglet "FINANCES GROUPE TOUT" nous avons plusieurs tableaux : 
+- le tableau avec entête "SUIVI DU VERSEMENT DES GROUPES DANS LA SOUS ZONE (Centres de retraite)"
+donnera le montant pour centre de retraite. la somme finale pour chaque tableau dans cet onglet se trouve tout en bas du tableau correspondant en colonne O.
+Par exemple, pour le centre de retraite c'est O120 (et il faudra le mettre en positif dans le resultat final).
+
+- Pour les contributions mensuelles, il faudra se basser sur le tableau avec entpete "SUIVI DU VERSEMENT DES GROUPES DANS LA SOUS ZONE (70% des Contributions mensuelles des groupes du Pays)"
+Total en O145.
+
+- Récupéré tous les chants "...reliquat..." depuis l'onglet "aregent_garde_chez_moi" et les sommes pour chaque reliquat se trouve en colonne O également.
+
+
+
+thierry.tagne@intervenants.efrei.net
+TTk@rol_&&94
